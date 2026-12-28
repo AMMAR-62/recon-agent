@@ -125,7 +125,10 @@ export default function App() {
       if (auditRes.ok) setAuditData(await auditRes.json())
       if (healthRes.ok) setHealth(await healthRes.json())
     } catch (err) {
-      setErrorMsg('Cannot reach ReconAgent backend API. Ensure FastAPI is running on :8000.')
+      const target = API_BASE || 'http://localhost:8000 (Vite proxy)'
+      setErrorMsg(
+        `Cannot reach ReconAgent backend API at ${target}. If deployed on Render free tier, wait ~40s for cold start and click Refresh.`
+      )
     }
   }
 
