@@ -7,7 +7,7 @@ asyncpg==0.30.0
 aiosqlite==0.20.0
 alembic==1.14.0
 redis==5.2.1
-langgraph==0.2.59
+langgraph==1.0.10rc1
 langchain-core==0.3.25
 httpx==0.28.1
 structlog==24.4.0
